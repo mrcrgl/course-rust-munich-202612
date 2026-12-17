@@ -1,0 +1,12 @@
+target_file: out/data.csv
+input_files:
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2018.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2019.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2020.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2021.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2022.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2023.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2024.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2025.csv.gz
+  - https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2026.csv.gz
+buffer: 1024
